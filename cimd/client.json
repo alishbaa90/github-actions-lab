@@ -1,0 +1,22 @@
+{
+  "client_id": "https://raw.githubusercontent.com/alishbaa90/github-actions-lab/main/cimd/client.json",
+  "client_name": "i24421-cimd-test",
+  "client_uri": "https://example.com",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "all-apis openid offline_access",
+  "application_type": "web",
+  "contacts": [
+    "i24421@example.com"
+  ]
+}
